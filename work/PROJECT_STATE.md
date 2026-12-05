@@ -1,6 +1,6 @@
 # The Invisible Postman: Project State
 
-**Checkpoint:** 2026-11-26 · Main branch advanced to `0cae992` with operational handoff commits; robust JPEG/SNP source lineage SRC-062–SRC-066 integrated; direct 2026 AES-GCM/RSA-KEM/RS-FEC/DCT/Telegram comparator added; confidence/evidence model refined for source dependence, counterevidence and separate status axes; T-007 reopened for targeted 66-source post-commit consistency verification; requested ZIP recorded as blocked T-016 pending corrected diagrams  
+**Checkpoint:** 2026-11-26 · Main branch advanced to `0cae992` with operational handoff commits; robust JPEG/SNP source lineage SRC-062–SRC-066 integrated; direct 2026 AES-GCM/RSA-KEM/RS-FEC/DCT/Telegram comparator added; confidence/evidence model refined for source dependence, counterevidence and separate status axes; T-007 reopened for targeted 66-source post-commit consistency verification; T-016 packaging subsequently withdrawn by author on 2026-12-05  
 **Branch:** `main`  
 **Maturity:** Theory only · No implementation · Not audited.
 
@@ -51,12 +51,12 @@ Operational documents have distinct roles: `PROJECT_STATE.md` is current state; 
 
 **T-015 remains complete.** Whole-object baseline and optional sender-selectable segmented representation remain independent of carrier/transport; the separate design note carries the optional linkage exploration.
 
-T-001–T-004 remain deferred optional evidence expansions. T-008 remains blocked until the central argument and evidence stabilise; T-009 remains deferred. T-016 is the requested upload-ready working ZIP, blocked on T-009 and distinct from T-012's frozen production release. No ZIP has been generated. Peer review and final release remain sequentially gated.
+T-001–T-004 remain deferred optional evidence expansions. T-008 remains blocked until the central argument and evidence stabilise; T-009 remains deferred. T-016 is cancelled by author direction; no packaging dependency remains. Peer review and final release remain sequentially gated.
 
 ## Exact next action
 
 The 2026-11-26 source-lineage and confidence/evidence refinements are now integrated into the thesis and supporting research. The next step is exact post-commit read-back and a targeted 66-source consistency pass; only then should T-007 be marked complete. After that, continue thesis-first research where a specific claim or contradiction justifies it. The direct hybrid Telegram paper narrows Candidate B; Candidate C remains a methodological candidate only and is not an originality finding.
 
-The immediate requested archive is T-016, but it cannot be produced to specification until corrected diagrams are complete: T-016 depends on T-009, and T-009 depends on T-008 research stability. Do not substitute historical Figures 01 and 03 or placeholders. No ZIP has been generated. Keep `WORKPLAN.md` unchanged as the stable roadmap. Do not reopen Candidate D or design a server/database subsystem.
+T-016 is cancelled. Continue thesis consistency and diagram readiness under the existing research gates. Keep `WORKPLAN.md` unchanged as the stable roadmap. Do not reopen Candidate D or design a server/database subsystem.
 
 The next controlled tests require accounts, devices or deployments that are not currently available. Do not imply they have been run.
