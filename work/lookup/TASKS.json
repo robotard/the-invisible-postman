@@ -7,7 +7,6 @@
   "next": [
     "The source-lineage and confidence/evidence integration from 2026-11-26 is committed for post-commit verification; continue thesis-first research only where a specific claim or contradiction justifies it.",
     "T-001–T-004 remain deferred source-specific or controlled-route evidence expansions, not dependencies of thesis construction.",
-    "T-016 is the user-requested upload-ready working repository ZIP. It is blocked on T-009 corrected diagrams, which depends on T-008 research stability; it is separate from the frozen production release T-012.",
     "Keep diagrams, independent peer review and final release gated; do not substitute historical figures or placeholders for corrected diagrams."
   ],
   "tasks": {
@@ -342,24 +341,15 @@
       "id": "T-016",
       "type": "packaging",
       "title": "Produce and verify the upload-ready working repository ZIP",
-      "status": "blocked",
+      "status": "cancelled",
       "priority": 9,
-      "targets": [
-        "thesis.md",
-        "diagrams/",
-        "docs/",
-        "verified repository ZIP artifact"
-      ],
-      "depends_on": [
-        "T-009"
-      ],
+      "targets": [],
+      "depends_on": [],
       "description": "User-requested working repository archive containing the integrated thesis, corrected stylised editable diagrams and supporting documentation. This is a packaging deliverable, not the frozen production thesis release in T-012, and does not authorize implementation.",
-      "next_action": "After T-009 is complete, pin the exact source commit, assemble the intended repository content, generate the ZIP using the permitted file-generation workflow, inspect its archive structure and extracted files, compare the inventory and hashes with the pinned source, and report the verified artifact path and checksum.",
-      "blockers": [
-        "T-009 is deferred and depends on T-008; T-008 remains blocked until the thesis argument and supporting evidence stabilise. Do not substitute historical Figures 01 and 03 or figure placeholders for the requested corrected stylised diagrams."
-      ],
-      "completion_rule": "A ZIP exists at a verified path; archive integrity and extraction checks pass; its inventory matches the pinned source; the integrated thesis, corrected editable diagrams and supporting documentation are present; omissions and SHA-256 are recorded. Do not describe it as the frozen production release or as independently reviewed.",
-      "last_updated": "2026-11-26"
+      "next_action": "None. Author withdrew ZIP deliverable on 2026-12-05.",
+      "blockers": [],
+      "completion_rule": "Not applicable: cancelled, not completed.",
+      "last_updated": "2026-12-05"
     }
   },
   "evidence_access_notes": {
@@ -390,6 +380,6 @@
   },
   "project_status": "Theory only · No implementation · Not audited.",
   "status_semantics": "repository_project_maturity_metadata_not_a_chat_response_footer",
-  "task_status_correction": "T-005–T-007 and T-013–T-015 were complete for their recorded scope. T-007 is reopened for the targeted 66-source consistency pass after SRC-062–SRC-066 integration. T-016 records the user-requested working repository ZIP as a separate packaging task, blocked by T-009; it is not the frozen production release T-012. T-001–T-004 remain deferred optional evidence expansions.",
-  "immediate_next_action": "Verify the post-commit read-back and cross-document consistency of SRC-062–SRC-066 and the confidence/evidence refinements. Then continue claim-specific research and reassess T-008. T-016 remains blocked until T-009 is complete; do not create an incomplete archive."
+  "task_status_correction": "T-005–T-007 and T-013–T-015 were complete for their recorded scope. T-007 is reopened for the targeted 66-source consistency pass after SRC-062–SRC-066 integration. T-016 cancelled by author direction on 2026-12-05. T-001–T-004 remain deferred optional evidence expansions.",
+  "immediate_next_action": "Verify the post-commit read-back and cross-document consistency of SRC-062–SRC-066 and the confidence/evidence refinements. Then continue claim-specific research and reassess T-008."
 }
