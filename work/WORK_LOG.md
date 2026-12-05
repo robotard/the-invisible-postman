@@ -2457,3 +2457,8 @@ The initial 403 result applied to the IACR ePrint PDF endpoint, not to all copie
 ### Verification state
 
 - This commit contains the research integration and a pending post-commit verification checkpoint. Exact read-back, source-ID/citation validation and task-registry consistency must be completed before T-007 is marked complete.
+
+
+## 2026-12-05 · Packaging scope correction
+
+- Author explicitly withdrew the ZIP deliverable. T-016 cancelled, not completed; historical records retained. No change to thesis architecture, diagram or review dependencies.
