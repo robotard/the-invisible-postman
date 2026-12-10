@@ -378,6 +378,8 @@ The profile names below make the unit of comparison explicit. They are documenta
 
 A profile may be promoted from literature or documentation reference to a service profile only when the product/client release, relevant account and privacy settings, route configuration and service-side lifecycle evidence are pinned. A deployed-evaluation claim additionally requires a declared, permitted test setup and captured observations. None of the six profiles currently meets that latter threshold. Their evidence classes must not be normalised into one confidence score or treated as if they observe the same layer.
 
+**Supplementary transport comparison — OnionShare 2.7.3 (SRC-067).** OnionShare exposes a locally hosted service through Tor. Access normally requires a separately communicated onion address and client-authentication credential; availability depends on the hosting endpoint remaining online. These are route-specific acquisition conditions, not cryptographic message identity or acceptance. A transfer completing does not establish authenticated multipart membership or logical-message completeness. This comparison introduces no mandatory service, address or Tor dependency into the architecture. The features documentation supports this limited comparison; the separate security-design page was inaccessible during review.
+
 ### 8.3 Image carrier and optional concealment
 
 An image is a carrier, not a key, identity credential or guaranteed entropy source. Image processing belongs in a route-specific adapter that does not own cryptographic secrets. Optional steganography attempts to make embedded material less apparent. It is a separate sub-layer and must be evaluated against detection and transformation; it does not encrypt, authenticate or hide all transfer metadata.
@@ -664,6 +666,8 @@ The following sources are cited in the current working text. This list is provis
 - Kumar, R., Bansal, S., & Bansal, R. K. (2025). *Downward recompression robust JPEG steganography via efficient content-adaptive embedding*. *Multimedia Tools and Applications, 84*, 49905–49928. https://doi.org/10.1007/s11042-025-21136-y
 - Kumar, R., Bansal, S., & Bansal, R. K. (2025). *Robust Data Hiding for High Fidelity JPEG Images Over Social Networking Platforms*. In *Adaptive Intelligence* (Lecture Notes in Electrical Engineering, Vol. 1280, pp. 353–362). Springer. https://doi.org/10.1007/978-981-97-9045-6_29
 - Khegay, V., Aldosh, B., Lisnevskyi, R., Lisnevskyi, V., Syssoyev, A., & Aliyev, B. (2026). *Robust Hybrid Image Steganography with Reed-Solomon Error Correction for JPEG-Resilient Covert Communication on Messaging Platforms*. 2026 International Conference on Cybersecurity, Digital Forensics, and AI Applications (ICCSDFAI), 393–398. https://doi.org/10.1109/ICCSDFAI70505.2026.11648064
+
+- OnionShare 2.7.3, [How OnionShare Works](https://docs.onionshare.org/2.7.3/en/features.html) (SRC-067; documentation reviewed 2026-12-10).
 
 ## Appendix A. Terminology
 
