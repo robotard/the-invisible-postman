@@ -844,3 +844,11 @@ This is an evolving bibliography and claim-mapping pass. It is not a systematic 
 - **Supports:** The IEEE publisher abstract describes AES-256-GCM, RSA-based key encapsulation, Reed–Solomon RS(255,223) forward error correction with approximately 12.5% redundancy and bit interleaving, and content-aware mid-frequency DCT embedding in the luminance channel. It reports a manually collected dataset of 50 natural HD images (720 × 1280 pixels), 50–150-byte payloads, average embedding time of approximately 1.4 seconds, a 100% success rate in the stated small-payload evaluation, PSNR above 34.8 dB and SSIM above 0.80. The abstract says payloads of 200 bytes or more exceeded the available capacity and separately reports high recovery in Telegram photo mode, with sensitivity to image resizing.
 - **Does not establish:** That the 100% figure applies specifically to Telegram; the key-to-human identity binding; the complete sender-authentication or key-lifecycle model; authenticated multi-carrier set membership; cross-route equivalence; a transport-neutral message protocol; or observer-specific privacy. The abstract does not provide enough detail to infer these properties or their absence.
 - **Review state:** IEEE Xplore publisher abstract and conference metadata reviewed on 2026-11-26; the direct IEEE page/PDF could not be accessed in this environment. No full-text review, code inspection or reproduction was performed. All reported metrics remain author-reported.
+
+
+## SRC-067 — OnionShare 2.7.3: optional transport comparator
+
+- Primary source: [How OnionShare Works](https://docs.onionshare.org/2.7.3/en/features.html), reviewed 2026-12-10.
+- Evidence: versioned product documentation; no deployment or source-code inspection. The [security design page](https://docs.onionshare.org/2.7.3/en/security.html) was inaccessible during this review.
+- Relevance: endpoint-hosted Tor onion service, separately conveyed access information, host availability and transfer lifecycle. These are carriage properties, not evidence of message-level authentication, multipart completeness or anonymity against every observer.
+- Disposition: supplementary comparator only; no change to the six primary profiles or endpoint architecture.
