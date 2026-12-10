@@ -60,3 +60,8 @@ The 2026-11-26 source-lineage and confidence/evidence refinements are now integr
 T-016 is cancelled. Continue thesis consistency and diagram readiness under the existing research gates. Keep `WORKPLAN.md` unchanged as the stable roadmap. Do not reopen Candidate D or design a server/database subsystem.
 
 The next controlled tests require accounts, devices or deployments that are not currently available. Do not imply they have been run.
+
+## 2026-12-10 research update
+
+- T-007: nine research files checked against 66 unique registered IDs; no unknown citations. Wider link/anchor and task checks remain open.
+- SRC-067 OnionShare features documentation integrated into thesis §8.2 and source register; both exact read-back verified. Security-design page inaccessible; no deployment tested. Supplementary comparator only. Register now 67 sources; targeted consistency pass must include SRC-067.
