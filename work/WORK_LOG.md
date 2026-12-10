@@ -2462,3 +2462,8 @@ The initial 403 result applied to the IACR ePrint PDF endpoint, not to all copie
 ## 2026-12-05 · Packaging scope correction
 
 - Author explicitly withdrew the ZIP deliverable. T-016 cancelled, not completed; historical records retained. No change to thesis architecture, diagram or review dependencies.
+
+
+## 2026-12-10 · OnionShare and targeted citation review
+
+- Checked nine core research files against 66 unique registered IDs, no unknown citations. Added SRC-067 to thesis and source register from versioned OnionShare features documentation. Exact read-back verified (thesis 6492aa6; register b542e64). Security page inaccessible. No route or architecture change. T-007 remains open for wider consistency checks; no diagrams or archive produced.
