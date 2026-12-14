@@ -1,5 +1,7 @@
 # Work Log — The Invisible Postman
 
+2026-12-14: Thesis commit c2bbde035156d3ec2514efca9e54e7e7546399dc adds §6.3.1 layered protection/partial compromise and §8.3 concealment-failure distinction; full saved content read-back verified. S/MIME RFC 8551 and existing HPKE comparator cited inline. No construction selected, no roadmap change, no test or proof. T-007 targeted consistency review and recent-paper source reconciliation remain outstanding.
+
 ## 2026-11-18 · Post-integration consistency pass and APIR count-plus-point investigation
 
 ### Work performed
