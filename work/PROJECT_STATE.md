@@ -1,5 +1,7 @@
 # The Invisible Postman: Project State
 
+2026-12-14: Thesis commit c2bbde035156d3ec2514efca9e54e7e7546399dc adds §6.3.1 layered protection/partial compromise and §8.3 concealment-failure distinction; full saved content read-back verified. S/MIME RFC 8551 and existing HPKE comparator cited inline. No construction selected, no roadmap change, no test or proof. T-007 targeted consistency review and recent-paper source reconciliation remain outstanding.
+
 **Checkpoint:** 2026-11-26 · Main branch advanced to `0cae992` with operational handoff commits; robust JPEG/SNP source lineage SRC-062–SRC-066 integrated; direct 2026 AES-GCM/RSA-KEM/RS-FEC/DCT/Telegram comparator added; confidence/evidence model refined for source dependence, counterevidence and separate status axes; T-007 reopened for targeted 66-source post-commit consistency verification; T-016 packaging subsequently withdrawn by author on 2026-12-05  
 **Branch:** `main`  
 **Maturity:** Theory only · No implementation · Not audited.
